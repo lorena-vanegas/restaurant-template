@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="es">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600&family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Menú - La Buena Mesa</title>
+     <link rel="stylesheet" href="static/css/style.css">
+</head>
+<body>
+    <header>
+        <button class="menu-toggle">☰</button>
+
+       <nav>
+         <a href="index.html">Inicio</a>
+        <a href="reservas.html">Reservas</a>
+        <a href="contacto.html">Contacto</a>
+        <a href="galeria.html">Galería</a>
+        
+    </nav>
+    </header>
+
+    <main>
+
+    <section id="menu" class="menu">
+
+        <h1>Nuestro Menú</h1>
+        <div class="menu-grid">
+    <div class="plato">
+        <img src="{{ url_for('static', filename='img/salmon.jpg') }}" alt="Plato 1">
+        <h3>Filete de Salmón</h3>
+        <p>$38.000</p>
+    </div>
+    <div class="plato">
+        <img src="{{ url_for('static', filename='img/pasta.jpg') }}" alt="Plato 2">
+        <h3>Pasta Carbonara</h3>
+        <p>$28.000</p>
+    </div>
+    <div class="plato">
+        <img src="{{ url_for('static', filename='img/pechuga.jpg') }}" alt="Plato 3">
+        <h3>Pechuga a la Plancha</h3>
+        <p>$20.000</p>
+    </div>
+    <div class="plato">
+        <img src="{{ url_for('static', filename='img/chuleta.jpg') }}" alt="Plato 4">
+        <h3>Chuleta de Cerdo</h3>
+        <p>$25.000</p>
+    </div>
+    <div class="plato">
+        <img src="{{ url_for('static', filename='img/costilla.jpg') }}" alt="Plato 5">
+        <h3>Costillas BBQ</h3>
+        <p>$20.000</p>
+    </div>
+    <div class="plato">
+        <img src="{{ url_for('static', filename='img/arroz.jpg') }}" alt="Plato 6">
+        <h3>Arroz Paisa</h3>
+        <p>$23.000</p>
+    </div>
+    <div class="plato">
+        <img src="{{ url_for('static', filename='img/lasaña.jpg') }}" alt="Plato 7">
+        <h3>Lasaña</h3>
+        <p>$28.000</p>
+    </div>
+    <div class="plato">
+        <img src="{{ url_for('static', filename='img/trucha.jpg') }}" alt="Plato 8">
+        <h3>Trucha en salsa de Camarones</h3>
+        <p>$30.000</p>
+    </div>
+</div>
+
+     
+    </section>
+    </main>
+
+     <!--================================ FOOTER =======================-->
+
+   <footer class="footer">
+
+    <div class="footer-contenido">
+
+        <div class="footer-col">
+            <h3>La Buena Mesa</h3>
+            <p>
+                Disfruta una experiencia gastronómica única en un ambiente
+                elegante, acogedor y pensado para compartir momentos especiales.
+            </p>
+        </div>
+
+        <div class="footer-col">
+            <h4>Horario</h4>
+            <p>Lunes a Domingo</p>
+            <p>11:00 a.m. – 10:00 p.m.</p>
+        </div>
+
+        <div class="footer-col">
+            <h4>Contacto</h4>
+            <p>📍 Bogotá, Colombia</p>
+            <p>📞 +57 312 345 6789</p>
+            <p>✉️ contacto@labuenamesa.com</p>
+        </div>
+
+    </div>
+
+    <div class="footer-copy">
+        <p>© 2026 La Buena Mesa. Todos los derechos reservados.</p>
+    </div>
+    <script src="static/js/script.js"></script>
+</body>
+</html>

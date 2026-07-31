@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="es">
+    
+
+<head>
+    <meta charset="UTF-8">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600&family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contacto - La Buena Mesa</title>
+    <link rel="stylesheet" href="static/css/style.css">
+</head>
+<body>
+    <header>
+        <button class="menu-toggle">☰</button>
+
+    <nav>
+        <a href="index.html">Inicio</a>
+        <a href="reservas.html">Reservas</a>
+        <a href="contacto.html">Contacto</a>
+        <a href="galeria.html">Galería</a>
+        
+    </nav>
+    </header>
+
+    <main>
+
+    <section class="contacto">
+        <h1>Contáctanos</h1>
+        <p>¿Tienes alguna duda o sugerencia? Escríbenos, nos encantará leerte.</p>
+
+        <div class="contacto-container">
+            <form method="post" action="#">
+                <input type="text" name="name" placeholder="Tu nombre" required>
+                <input type="email" name="email" placeholder="Tu correo" required>
+                <textarea name="message" placeholder="Tu mensaje" rows="5" required></textarea>
+                <button type="submit">Enviar mensaje</button>
+            </form>
+
+            <div class="info">
+                <h3>Información de contacto</h3>
+                <p><strong>Dirección:</strong> Calle 123 #45-67, Bogotá</p>
+                <p><strong>Teléfono:</strong> +57 312 345 6789</p>
+                <p><strong>Correo:</strong> contacto@labuenamesa.com</p>
+                <p><strong>Horario:</strong> Lunes a Domingo 11:00 a.m. – 10:00 p.m.</p>
+                <a href="https://wa.me/573123456789" class="btn-whatsapp" target="_blank">
+    💬 Escríbenos por WhatsApp
+</a>
+
+<!--=========================== mapa ====================-->
+<div class="mapa">
+    <h2>Nuestra ubicación</h2>
+
+    <iframe
+        src="https://www.google.com/maps?q=Bogotá,Colombia&output=embed"
+        loading="lazy"
+        allowfullscreen>
+    </iframe>
+</div>
+            </div>
+        </div>
+    </section>
+    </main>
+
+     <!--================================ FOOTER =======================-->
+
+   <footer class="footer">
+
+    <div class="footer-contenido">
+
+        <div class="footer-col">
+            <h3>La Buena Mesa</h3>
+            <p>
+                Disfruta una experiencia gastronómica única en un ambiente
+                elegante, acogedor y pensado para compartir momentos especiales.
+            </p>
+        </div>
+
+        <div class="footer-col">
+            <h4>Horario</h4>
+            <p>Lunes a Domingo</p>
+            <p>11:00 a.m. – 10:00 p.m.</p>
+        </div>
+
+        <div class="footer-col">
+            <h4>Contacto</h4>
+            <p>📍 Bogotá, Colombia</p>
+            <p>📞 +57 312 345 6789</p>
+            <p>✉️ contacto@labuenamesa.com</p>
+        </div>
+
+    </div>
+
+    <div class="footer-copy">
+        <p>© 2026 La Buena Mesa. Todos los derechos reservados.</p>
+    </div>
+    <script src="static/js/script.js"></script>
+</body>
+</html>
+

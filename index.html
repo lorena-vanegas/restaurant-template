@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="es">
+    
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Restaurante La Buena Mesa</title>
+     <link rel="stylesheet" href="static/css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600&family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header>
+        <button class="menu-toggle">☰</button>
+
+      
+        <nav>
+         <a href="index.html">Inicio</a>
+        <a href="reservas.html">Reservas</a>
+        <a href="contacto.html">Contacto</a>
+        <a href="galeria.html">Galería</a>
+        
+
+    </nav>
+    </header>
+
+    <main>
+
+    <section class="hero">
+        <h1>Bienvenido a La Buena Mesa </h1>
+        <p>Disfruta una experiencia gastronómica única</p>
+
+        <!-- =========================== BOTON VER MENU==========================-->
+        <a href="{{ url_for('menu') }}" class="btn-ver-menu">Ver Menú</a></section>
+
+
+
+<!-- SECCION SOBRE NOSOTROS-->
+        <section class="nosotros">
+
+        <h2>Nuestra historia</h2>
+
+<p>En <strong>La Buena Mesa</strong>
+nos apasiona crear momentos memorables alrededor de una buena comida. Desde nuestra apertura en 1999, hemos trabajado con la visión de ofrecer a nuestros comensales no solo una comida deliciosa,
+ sino una experiencia única. Nuestra misión es que cada plato servido en nuestra mesa sea un reflejo de nuestra dedicación, calidad y amor por la cocina.</p>
+
+<h3>Introducción</h3>
+
+<p>La idea de La Buena Mesa nació de la necesidad de reunir a las personas a través de la buena comida.  
+el restaurante se ha convertido en un punto de encuentro para todos aquellos que desean disfrutar de lo mejor de la gastronomía tradicional, con un toque moderno. Desde el primer día, nos comprometimos a ofrecer platos que fueran más que simples alimentos: una celebración de los sabores, los aromas y las texturas que nos unen.</p>
+
+<h3>Lo que nos diferencia</h3>
+<ul>
+
+<li>Ingredientes Frescos: Seleccionamos solo los mejores ingredientes locales para preparar platos llenos de sabor.</li>
+
+<li>Cocina Casera y Moderna: Respetamos las tradiciones culinarias, pero las adaptamos con técnicas modernas.</li>
+
+<li>Ambiente Acogedor: Queremos que te sientas como en casa, en un ambiente familiar y relajado, ideal para compartir con seres queridos.</li>
+</ul>
+
+<h3>Nuestra Misión</h3>
+
+<p>En La Buena Mesa,
+creemos que la comida tiene el poder de conectar a las personas. Es por eso que nos esforzamos por ofrecer un servicio excepcional y un ambiente cálido.
+donde cada comida sea una experiencia única.</p></section></section>
+
+    </section>
+    </main>
+
+     <!--================================ FOOTER =======================-->
+
+   <footer class="footer">
+
+    <div class="footer-contenido">
+
+        <div class="footer-col">
+            <h3>La Buena Mesa</h3>
+            <p>
+                Disfruta una experiencia gastronómica única en un ambiente
+                elegante, acogedor y pensado para compartir momentos especiales.
+            </p>
+        </div>
+
+        <div class="footer-col">
+            <h4>Horario</h4>
+            <p>Lunes a Domingo</p>
+            <p>11:00 a.m. – 10:00 p.m.</p>
+        </div>
+
+        <div class="footer-col">
+            <h4>Contacto</h4>
+            <p>📍 Bogotá, Colombia</p>
+            <p>📞 +57 312 345 6789</p>
+            <p>✉️ contacto@labuenamesa.com</p>
+        </div>
+
+    </div>
+
+    <div class="footer-copy">
+        <p>© 2026 La Buena Mesa. Todos los derechos reservados.</p>
+    </div>
+
+    <script src="static/js/script.js"></script>
+</body>
+</html>

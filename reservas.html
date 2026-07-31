@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Reservas | La buena Mesa</title>
+    <link rel="stylesheet" href="static/css/style.css">
+</head>
+<body>
+
+    <!-- 🔝 ENCABEZADO -->
+    <header>
+        <button class="menu-toggle">☰</button>
+
+       <nav>
+         <a href="index.html">Inicio</a>
+        <a href="reservas.html">Reservas</a>
+        <a href="contacto.html">Contacto</a>
+        <a href="galeria.html">Galería</a>
+         
+        
+    </nav>
+    </header>
+
+    <main>
+
+    <!-- 📝 FORMULARIO DE RESERVAS -->
+    <section class="reservas">
+        <h2>Reserva tu mesa</h2>
+        <p>Completa el siguiente formulario y disfruta una experiencia inolvidable.</p>
+
+        <div class="formulario-reserva">
+
+            <form action="/reservas" method="POST">
+                <p id="mensaje-reserva" class="mensaje-reserva"></p>
+                <input type="text" name="nombre" placeholder="Tu nombre" required>
+                <input type="email" name="correo" placeholder="Tu correo electrónico" required>
+                <input type="tel" name="telefono" placeholder="Teléfono" required>
+                <input type="date" name="fecha" required>
+                <input type="time" name="hora" required>
+
+                <select name="personas" required>
+                    <option value="">Número de personas</option>
+                    <option value="1">1 persona</option>
+                    <option value="2">2 personas</option>
+                    <option value="3">3 personas</option>
+                    <option value="4">4 personas</option>
+                    <option value="5">5 o más</option>
+                </select>
+
+                <textarea name="mensaje" rows="3" placeholder="Mensaje opcional"></textarea>
+
+                <button type="submit">Reservar Ahora</button>
+            </form>
+        </div>
+    </section>
+    </main>
+
+    <!--================================ FOOTER =======================-->
+
+   <footer class="footer">
+
+    <div class="footer-contenido">
+
+        <div class="footer-col">
+            <h3>La Buena Mesa</h3>
+            <p>
+                Disfruta una experiencia gastronómica única en un ambiente
+                elegante, acogedor y pensado para compartir momentos especiales.
+            </p>
+        </div>
+
+        <div class="footer-col">
+            <h4>Horario</h4>
+            <p>Lunes a Domingo</p>
+            <p>11:00 a.m. – 10:00 p.m.</p>
+        </div>
+
+        <div class="footer-col">
+            <h4>Contacto</h4>
+            <p>📍 Bogotá, Colombia</p>
+            <p>📞 +57 312 345 6789</p>
+            <p>✉️ contacto@labuenamesa.com</p>
+        </div>
+
+    </div>
+
+    <div class="footer-copy">
+        <p>© 2026 La Buena Mesa. Todos los derechos reservados.</p>
+    </div>
+
+</footer>
+<script src="static/js/script.js"></script>
+</body>
+</html>
+
+    
+
+
